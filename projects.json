@@ -14,7 +14,7 @@
     "tech": ["HTML", "CSS", "JavaScript"],
     "live": "https://portfoliofabhishek.netlify.app/",
     "github": "https://github.com/abhibankar104-AP/abhi_portfolio"
-<<<<<<< HEAD
+
   },
   {
     "image": "images/jscompiler.jpeg",
@@ -31,7 +31,6 @@
     "tech": ["Python", "React js", "Javascript"],
     "live": "https://forex-algo-trading.netlify.app/",
     "github": "https://github.com/abhibankar104-AP/forex_bot"
-=======
->>>>>>> d454abf3fc97eeb83fe58203cd4f89210e67460f
+
   }
 ]
