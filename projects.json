@@ -1,0 +1,34 @@
+[
+  {
+    "image": "images/shopping.jpeg",
+    "title": "Shopping website",
+    "description": "E-commerce website that contains vast range of products.",
+    "tech": ["JavaScript", "API", "HTML"],
+    "live": "https://my-shopverse.netlify.app/",
+    "github": "https://github.com/abhibankar104-AP/shopverse"
+  },
+  {
+    "image": "images/portfolio2.jpeg",
+    "title": "Personal Portfolio Website",
+    "description": "Responsive and animated portfolio website with modern UI/UX and dark/light mode support.",
+    "tech": ["HTML", "CSS", "JavaScript"],
+    "live": "https://portfoliofabhishek.netlify.app/",
+    "github": "https://github.com/abhibankar104-AP/abhi_portfolio"
+  },
+  {
+    "image": "images/jscompiler.jpeg",
+    "title": "Online JavaScript Compiler",
+    "description": "A web-based JavaScript compiler that lets developers write, run, and test JavaScript code with instant output in a clean, interactive interface.",
+    "tech": ["HTML", "CSS", "JavaScript"],
+    "live": "https://javascriptcompilerbase.netlify.app/",
+    "github": "https://github.com/abhibankar104-AP/jscompiler"
+  },
+  {
+    "image": "images/Algo.jpeg",
+    "title": "Algo trading System",
+    "description": "Algo trading bot for the Forex Market with the demo account facility with Virtual Market Data.",
+    "tech": ["Python", "React js", "Javascript"],
+    "live": "https://forex-algo-trading.netlify.app/",
+    "github": "https://github.com/abhibankar104-AP/forex_bot"
+  }
+]
